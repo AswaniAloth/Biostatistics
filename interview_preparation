@@ -1,1 +1,18 @@
 
+1. Example interview question: How would you explain SDTM versus ADaM?
+
+Here is a suggested answer you can use in your Daiichi Sankyo interview.
+
+Interview-ready answer
+Recommended
+
+"SDTM and ADaM are two important CDISC standards used in clinical trial data programming.
+
+SDTM is primarily used to standardize and organize clinical trial data collected from different sources into predefined domains, such as Demographics, Adverse Events and Laboratory Results.
+
+ADaM, on the other hand, is designed to support statistical analysis. It uses SDTM data and other appropriate source data to create analysis-ready datasets containing derived variables, analysis flags and parameters according to the Statistical Analysis Plan.
+
+For example, SDTM AE contains collected adverse event information, whereas ADaM ADAE includes additional analysis variables such as treatment-emergent flags, enabling the statistical analysis of adverse events.
+
+In summary, SDTM standardizes the clinical data, while ADaM prepares the data for statistical analysis and ensures traceability and reproducibility of the results."
+   
